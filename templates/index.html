@@ -1,0 +1,339 @@
+{% extends "base.html" %}
+{% block title %}صفحه اصلی{% endblock %}
+{% block content %}
+{% load static %}
+  <main class="main">
+
+    <!-- Hero Section -->
+    <section id="hero" class="hero section dark-background">
+
+      <img src="{%static 'assets/img/world-dotted-map.png' %}" alt="" class="hero-bg" data-aos="fade-in">
+
+      <div class="container">
+        <div class="row gy-4 d-flex justify-content-between">
+          <div class="col-lg-6 order-2 order-lg-1 d-flex flex-column justify-content-center"><br>
+            <h2 data-aos="fade-up">مشاوره،طراحی واجرای کلیه تاسیسات مکانیکی <br> سازه های فلزی،آب و فاضلاب، گاز و آتش نشانی <br> شوفاژ،فنی کوئل،موتورخانه</h2>
+            <p data-aos="fade-up" data-aos-delay="100"></p>
+            
+            <div class="row gy-4" data-aos="fade-up" data-aos-delay="300">
+
+              {% comment %} <div class="col-lg-3 col-6">
+                <div class="stats-item text-center w-100 h-100">
+                  <span data-purecounter-start="0" data-purecounter-end="232" data-purecounter-duration="0" class="purecounter">232</span>
+                  <p>Clients</p>
+                </div>
+              </div><!-- End Stats Item --> 
+
+              <div class="col-lg-3 col-6">
+                <div class="stats-item text-center w-100 h-100">
+                  <span data-purecounter-start="0" data-purecounter-end="9" data-purecounter-duration="0" class="purecounter">521</span>
+                  <p>تعداد پروژها</p>
+                </div>
+              </div><!-- End Stats Item -->
+
+               <div class="col-lg-3 col-6">
+                <div class="stats-item text-center w-100 h-100">
+                  <span data-purecounter-start="0" data-purecounter-end="1453" data-purecounter-duration="0" class="purecounter">1453</span>
+                  <p>Support</p>
+                </div>
+              </div><!-- End Stats Item --> 
+
+              <div class="col-lg-3 col-6">
+                <div class="stats-item text-center w-100 h-100">
+                  <span data-purecounter-start="0" data-purecounter-end="32" data-purecounter-duration="0" class="purecounter">32</span>
+                  <p>تعداد کارگران</p>
+                </div>
+              </div><!-- End Stats Item -->{% endcomment %}
+
+            </div>
+
+          </div>
+
+          <div class="col-lg-5 order-1 order-lg-2 hero-img" data-aos="zoom-out">
+            <img src="{%static 'assets/img/logo.jpg' %}" class="img-fluid mb-3 mb-lg-0" alt="">
+          </div>
+
+        </div>
+      </div>
+
+    </section><!-- /Hero Section -->
+
+    <!-- Featured Services Section -->
+    <section id="featured-services" class="featured-services section">
+
+      <div class="container">
+
+        <div class="row gy-4">
+
+          <div class="col-lg-4 col-md-6 service-item d-flex" data-aos="fade-up" data-aos-delay="100">
+            <div>
+              <h4 class="title"> تأسیسات مکانیکی و زیربنایی</h4>
+              <p class="description">طراحی و اجرای سیستم‌های آب و فاضلاب، آبرسانی، گازرسانی و شبکه‌های لوله‌کشی صنعتی و خانگی.<br/>
+تمام مراحل شامل نقشه‌کشی، نصب، عایق‌کاری و تست فشار انجام می‌شود تا زیرساخت ساختمان با کمترین اتلاف انرژی و بالاترین راندمان کار کند.</p>
+            </div>
+          </div>
+          <!-- End Service Item -->
+
+          <div class="col-lg-4 col-md-6 service-item d-flex" data-aos="fade-up" data-aos-delay="200">
+            <div>
+              <h4 class="title">سیستم‌های گرمایشی و سرمایشی</h4>
+              <p class="description">ارائه‌ی خدمات کامل برای شوفاژ، فن‌کویل و موتورخانه شامل نصب، سرویس، تنظیم مشعل، رسوب‌زدایی و بهینه‌سازی مصرف انرژی.<br/>
+هدف ما تأمین آسایش حرارتی پایدار در تمام فصول است.</p>
+            </div>
+          </div><!-- End Service Item -->
+
+          <div class="col-lg-4 col-md-6 service-item d-flex" data-aos="fade-up" data-aos-delay="300">
+            <div>
+              <h4 class="title">سازه‌های فلزی و ایمنی ساختمان</h4>
+              <p class="description">طراحی و اجرای سازه‌های فلزی پشتیبان، خطوط ایمن گاز و سیستم‌های پیشرفته آتش‌نشانی و اطفاء حریق.<br/>
+هر پروژه با رعایت اصول فنی، استاندارد ملی و زیر نظر کارشناسان ایمنی اجرا می‌شود.</p>
+            </div>
+          </div><!-- End Service Item -->
+        </div>
+      </div>
+    </section><!-- /Featured Services Section -->
+    <section id="about" class="about section">
+      <div class="container">
+        <div class="row gy-4">
+          <div class="col-lg-6 position-relative align-self-start order-lg-last order-first" data-aos="fade-up" data-aos-delay="200"><br/><br/><br/><br/><br/>
+           <img src="{%static 'assets/img/logo.jpg' %}" class="img-fluid" alt="" style="height: 400px; width: auto;">
+              {% if vid_one %}      <a href="{{vid_one.video_file.url}}" class="glightbox pulsating-play-btn"></a>{% endif %}
+          </div>
+
+          <div class="col-lg-6 content order-last  order-lg-first" data-aos="fade-up" data-aos-delay="100">
+            <h3>درباره ما</h3>
+            <p>
+               شرکت پولاد مکانیک پارسه درتاریخ ۱۳۹۹/۱۲/۲۵ به شماره ثبت ۵۷۵۱۴۸ به شناسه ملی ۱۴۰۰۹۹۰۱*** ثبت و تاسیس  شده است.
+            </p>
+ {% if sav_one %}   <img src="{{sav_one.image.url}}" class="img-fluid" alt="" style="width: 800px; max-width: 100%; height: auto;">  {% endif %}
+            <ul>
+              <li>
+                <i class="bi bi-diagram-3"></i>
+                <div style="width: 100%;">
+                  <h5>موضوع فعالیت:</h5>
+                  <p style="width: 100%; white-space: normal; overflow-wrap: break-word;">انجام کلیه امور مربوط به طراحی و نظارت و اجرا و نگهداری تاسیسات الکتریکی و مکانیکی و گاز رسانی پروژه های عمرانی و ساختمانی و صنعتی ارائه کلیه خدمات در زمینه های فنی مهندسی و اجرای شبکه های خطوط انتقال آب اعم از شهری و روستایی و جمع آوری و انتقال فاضلاب و ایستگاه های پمپاژ آب و نیروگاه ها محاسبات اجرا و نظارت پروژه های عمرانی و ساختمانی شامل سازه های بتنی فلزی و مجموعه های ورزشی استخر و سونا و جکوزی و بازسازی مدیریت پیمان پروژه های عمرانی و ساختمانی تامین انواع ماشین آلات سنگین و سبک راه سازی عقد قرارداد با نهاد های دولتی و کلیه اشخاص حقیقی و حقوقی در قالب مناقصه و مزایده اخذ و اعطا نمایندگی شرکت های معتبر داخلی و خارجی اخذ وام و اعتبارات بصورت ارزی و ریالی از کلیه بانک های داخلی و خارجی شرکت در کلیه مناقصات و پیمان ها و مزایدات دولتی و خصوصی اعم از داخلی و بین المللی برگزاری و شرکت در کلیه همایش ها و سمینارها و کنفراس های مختلف داخلی و خارجی درصورت لزوم پس از اخذ مجوزهای لازم از مراجع ذیربط</p>
+                </div>
+              </li>
+            </ul>
+{% comment %}         <i class="bi bi-fullscreen-exit"></i>
+                <div>
+                  <h5>Magnam soluta odio exercitationem reprehenderi</h5>
+                  <p>Quo totam dolorum at pariatur aut distinctio dolorum laudantium illo direna pasata redi</p>
+                </div>
+              </li>
+              <li>
+                <i class="bi bi-broadcast"></i>
+                <div>
+                  <h5>Voluptatem et qui exercitationem</h5>
+                  <p>Et velit et eos maiores est tempora et quos dolorem autem tempora incidunt maxime veniam</p>
+                </div>
+              </li>
+            </ul>
+          </div>
+
+        </div>
+
+      </div>{% endcomment %}
+
+    </section><!-- /About Section -->
+
+    <!-- Services Section -->
+    <section id="services" class="services section">
+
+      <!-- Section Title -->
+      <div class="container section-title" data-aos="fade-up">
+        <span>گواهینامه ها<br></span>
+        <h2>گواهینامه ها</h2>
+
+      </div><!-- End Section Title -->
+
+      <div class="container">
+
+        <div class="row gy-4">
+
+<!-- کارت اول برای دسته‌بندی اول (cat_one) -->
+{% if cat_one %}
+<div class="col-lg-4 col-md-6" data-aos="fade-up" data-aos-delay="100">
+    <div class="card">
+        <div class="card-img">
+            <!-- فرض می‌کنیم دسته‌بندی شیء دارای فیلد image.url است -->
+            <img src="{{cat_one.image.url}}" alt="{{cat_one.name}}" class="img-fluid">
+        </div>
+        <!-- استفاده از نام دسته‌بندی به عنوان عنوان -->
+        <h3><a href="#" class="stretched-link">{{ cat_one.name }}</a></h3>
+        <p>{{ cat_one.description }}</p> <!-- یا هر فیلد دیگری که برای نمایش می‌خواهید -->
+    </div>
+</div><!-- End Card Item 1 -->
+{% endif %}
+
+<!-- کارت دوم برای دسته‌بندی دوم (cat_two) -->
+{% if cat_two %}
+<div class="col-lg-4 col-md-6" data-aos="fade-up" data-aos-delay="200">
+    <div class="card">
+        <div class="card-img">
+            <img src="{{cat_two.image.url}}" alt="{{cat_two.name}}" class="img-fluid">
+        </div>
+        <h3><a href="#" class="stretched-link">{{ cat_two.name }}</a></h3>
+        <p>{{ cat_two.description }}</p>
+    </div>
+</div><!-- End Card Item 2 -->
+{% endif %}
+
+<!-- در صورت نیاز، می‌توانید حلقه اصلی محصولات (اگر قبلا داشتید) را نیز اضافه کنید -->
+{% comment %}
+{% for hh in product_list %} 
+...
+{% endfor %}
+{% endcomment %}
+
+{% if cat_three %}
+
+          <div class="col-lg-4 col-md-6" data-aos="fade-up" data-aos-delay="300">
+            <div class="card">
+              <div class="card-img">
+                <img src="{{cat_three.image.url}}" alt="{{cat_three.name}}" class="img-fluid">
+              </div>
+              <h3><a href="#" class="stretched-link">{{ cat_three.name }}</a></h3>
+              <p>{{ cat_three.description }}</p>
+            </div>
+          </div><!-- End Card Item -->
+
+{% endif %}          
+
+{% if cat_four %}
+
+          <div class="col-lg-4 col-md-6" data-aos="fade-up" data-aos-delay="400">
+            <div class="card">
+              <div class="card-img">
+                <img src="{{cat_four.image.url}}" alt="{{cat_four.name}}" class="img-fluid">
+              </div>
+              <h3><a href="#" class="stretched-link">{{ cat_four.name }}</a></h3>
+              <p>{{ cat_four.description }}</p>
+            </div>
+          </div><!-- End Card Item -->
+
+{% endif %}          
+
+{% if cat_five %}          
+
+          <div class="col-lg-4 col-md-6" data-aos="fade-up" data-aos-delay="500">
+            <div class="card">
+              <div class="card-img">
+                <img src="{{cat_five.image.url}}" alt="{{cat_five.name}}" class="img-fluid">
+              </div>
+              <h3><a href="#" class="stretched-link">{{ cat_five.name }}</a></h3>
+              <p>{{ cat_five.description }}</p>
+            </div>
+          </div><!-- End Card Item -->
+
+{% endif %}          
+
+{% if cat_six %}
+
+          <div class="col-lg-4 col-md-6" data-aos="fade-up" data-aos-delay="600">
+            <div class="card">
+              <div class="card-img">
+                <img src="{{cat_six.image.url}}" alt="{{cat_six.name}}" class="img-fluid">
+              </div>
+              <h3><a href="#" class="stretched-link">{{ cat_six.name }}</a></h3>
+              <p>{{ cat_six.description }}</p>
+            </div>
+          </div><!-- End Card Item -->
+
+        </div>
+
+      </div>
+
+    </section><!-- /Services Section -->
+{% endif %}
+    <!-- Call To Action Section -->
+    <section id="call-to-action" class="call-to-action section dark-background">
+
+      <img src="{%static 'assets/img/cta-bg.jpg' %}" alt="">
+
+      <div class="container">
+        <div class="row justify-content-center" data-aos="zoom-in" data-aos-delay="100">
+          <div class="col-xl-10">
+            <div class="text-center">
+              <h3>آدرس صفحات مجازی:</h3>
+              <a class="cta-btn" href="https://instagram.com/pirs6135/">صفحه اینستاگرام</a>
+              <a class="cta-btn" href="https://instagram.com/pirs6135/">صفحه تلگرام</a>
+            </div>
+          </div>
+        </div>
+      </div>
+
+    </section><!-- /Call To Action Section -->
+
+    <!-- Features Section -->
+
+    <section id="features" class="features section">
+
+      <!-- Section Title -->
+      <div class="container section-title" data-aos="fade-up">
+        <span>Engineering Techical Company <br/> Parseh Mechanical Steel</span>
+        <h2>Engineering Techical Company <br/> Parseh Mechanical Steel</h2>
+      </div><!-- End Section Title -->
+
+      <div class="container">
+
+        <div class="row gy-4 align-items-center features-item">
+          <div class="col-md-5 d-flex align-items-center" data-aos="zoom-out" data-aos-delay="100">
+            <img src="{%static 'assets/img/111.jpg' %}" class="img-fluid" alt="">
+          </div>
+          <div class="col-md-7" data-aos="fade-up" data-aos-delay="100">
+            <h3 style="text-align: left; direction: ltr;">Mechanical Utilities and Infrastructure</h3>
+            <p class="fst-italic" style="text-align: left; direction: ltr;">
+    Engineering and Construction of Water Supply, Sewage, Gas Distribution, and Industrial/Residential Piping Systems<br>
+    Full‑scope services cover design, installation, insulation, and pressure testing to deliver energy‑efficient, high‑performance building infrastructure.
+</p>
+          </div>
+        </div><!-- Features Item -->
+
+        <div class="row gy-4 align-items-center features-item">
+          <div class="col-md-5 order-1 order-md-2 d-flex align-items-center" data-aos="zoom-out" data-aos-delay="200">
+            <img src="{%static 'assets/img/222.jpg' %}" class="img-fluid" alt="">
+          </div>
+          <div class="col-md-7 order-2 order-md-1" data-aos="fade-up" data-aos-delay="200">
+            <h3 style="text-align: left; direction: ltr;">Heating and Cooling Systems</h3>
+            <p class="fst-italic" style="text-align: left; direction: ltr;">
+    End‑to‑end solutions for radiators, fan coils, and boiler houses — from installation and regular servicing to burner tuning, system descaling, and energy performance enhancement.
+Committed to delivering consistent, energy‑efficient indoor comfort all year long.
+            </p>
+          </div>
+        </div><!-- Features Item -->
+
+        <div class="row gy-4 align-items-center features-item">
+          <div class="col-md-5 d-flex align-items-center" data-aos="zoom-out">
+            <img src="{%static 'assets/img/333.jpg' %}" class="img-fluid" alt="">
+          </div>
+          <div class="col-md-7" data-aos="fade-up">
+            <h3 style="text-align: left; direction: ltr;">Steel Structures and Building Safety</h3>
+            <p class="fst-italic" style="text-align: left; direction: ltr;">
+   Comprehensive Design and Implementation of Load‑Bearing Metal Structures, Secure Gas Distribution Networks, and Modern Fire Detection/Suppression Systems.
+Every phase adheres to engineering best practices, national regulations, and is monitored by qualified safety professionals.
+</p>
+
+    </section><!-- /Features Section -->
+
+
+    <!-- Testimonials Section -->
+   
+   <h3>مدیر عامل: آقای محمد علی خسروی</h3>   
+
+  <img src="{% static 'assets/img/444.jpg' %}" class="img-fluid" alt="" 
+     style="width: 100%; height: 620px; object-fit: cover;">
+    <!-- Faq Section -->
+
+            </div>
+
+          </div>
+
+        </div>
+
+      </div>
+
+    </section><!-- /Faq Section -->
+
+  </main>
+{% endblock content %}

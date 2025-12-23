@@ -1,0 +1,103 @@
+{% extends "base.html" %}
+{% block title %}درباره ما{% endblock %}
+{% block content %}
+{% load static %}<br/><br/><br/><br/><br/><body style="background-color: #041b35;"></body>
+  <main class="main">
+     <div class="col-12" data-aos="zoom-out">
+    <img src="{%static 'assets/img/titles.jpg' %}" class="img-fluid w-100" alt="Full Width Graphic Element">
+</div><br/>
+<h5 style="color: white;">
+شرکت پولاد مکانیک پارسه درتاریخ ۱۳۹۹/۱۲/۲۵ به شماره ثبت ۵۷۵۱۴۸ به شناسه ملی ۱۴۰۰۹۹۰۱*** ثبت و تاسیس  شده است.
+</h5><br/>
+<h4 style="color: white;">فعالیت:</h4>
+<p style="color: white;">انجام کلیه امور مربوط به طراحی و نظارت و اجرا و نگهداری تاسیسات الکتریکی و مکانیکی و گاز رسانی پروژه های عمرانی و ساختمانی و صنعتی ارائه کلیه خدمات در زمینه های فنی مهندسی و اجرای شبکه های خطوط انتقال آب اعم از شهری و روستایی و جمع آوری و انتقال فاضلاب و ایستگاه های پمپاژ آب و نیروگاه ها محاسبات اجرا و نظارت پروژه های عمرانی و ساختمانی شامل سازه های بتنی فلزی و مجموعه های ورزشی استخر و سونا و جکوزی و بازسازی مدیریت پیمان پروژه های عمرانی و ساختمانی تامین انواع ماشین آلات سنگین و سبک راه سازی عقد قرارداد با نهاد های دولتی و کلیه اشخاص حقیقی و حقوقی در قالب مناقصه و مزایده اخذ و اعطا نمایندگی شرکت های معتبر داخلی و خارجی اخذ وام و اعتبارات بصورت ارزی و ریالی از کلیه بانک های داخلی و خارجی شرکت در کلیه مناقصات و پیمان ها و مزایدات دولتی و خصوصی اعم از داخلی و بین المللی برگزاری و شرکت در کلیه همایش ها و سمینارها و کنفراس های مختلف داخلی و خارجی درصورت لزوم پس از اخذ مجوزهای لازم از مراجع ذیربط</p>
+ <main class="main">
+     <div class="col-12" data-aos="zoom-out">
+{% if sav_one %}   <img src="{{sav_one.image.url}}" class="img-fluid" alt="" style="width: 800px; max-width: 100%; height: auto;">  {% endif %}
+</div>
+{% comment %} 
+    <!-- Page Title -->
+    <div class="page-title dark-background" data-aos="fade" style="background-image: url({% static 'assets/img/title.jpg' %});">
+      <div class="container position-relative">
+       <h1>درباره ما</h1>
+        <p>Esse dolorum voluptatum ullam est sint nemo et est ipsa porro placeat quibusdam quia assumenda numquam molestias.</p>
+        <nav class="breadcrumbs">
+          <ol>
+            <li><a href="{% url 'index' %}">صفحه اصلی</a></li>
+            <li class="current">درباره ما</li>
+          </ol>
+        </nav>
+      </div>
+    </div><!-- End Page Title -->{% endcomment %}
+
+    <!-- About Section -->
+    <section id="about" class="about section">
+
+      <div class="container">
+
+        <div class="row gy-4">
+
+          <div class="col-lg-6 position-relative align-self-start order-lg-last order-first" data-aos="fade-up" data-aos-delay="200">
+                        <img src="{%static 'assets/img/logo.jpg' %}" class="img-fluid" alt="" style="height: 400px; width: auto;">
+              {% if vid_one %}      <a href="{{vid_one.video_file.url}}" class="glightbox pulsating-play-btn"></a>{% endif %}
+          </div>
+          </div>
+
+          <div class="col-lg-6 content order-last  order-lg-first" data-aos="fade-up" data-aos-delay="100">
+            
+            
+          </div>
+
+        </div>
+
+      </div>
+
+    </section><!-- /About Section -->
+
+    <!-- Stats Section -->
+    <section id="stats" class="stats section">
+
+      <div class="container" data-aos="fade-up" data-aos-delay="100">
+
+        <div class="row gy-4">
+
+    <!-- Team Section -->
+    <section id="team" class="team section">
+
+      <!-- Section Title -->
+      <div class="container section-title" data-aos="fade-up">
+        <span>اعضاء:<br></span>
+        <h2>اعضاء:</h2>
+      </div><!-- End Section Title -->
+
+      <div class="container">
+
+        <div class="row">
+
+ 
+
+          <div class="col-lg-4 col-md-6 d-flex" data-aos="fade-up" data-aos-delay="200">
+            <div class="member">
+              <img src="{%static 'assets/img/team/modir.jpg' %}" class="img-fluid" alt="">
+              <div class="member-content">
+                <h4>مدیر عامل:</h4>
+                <span>آقای محمد علی خسروی</span>
+                <div class="social">
+                  <a href=""><i class="bi bi-twitter-x"></i></a>
+                  <a href=""><i class="bi bi-facebook"></i></a>
+                  <a href=""><i class="bi bi-instagram"></i></a>
+                  <a href=""><i class="bi bi-linkedin"></i></a>
+                </div>
+              </div>
+            </div>
+          </div><!-- End Team Member -->
+
+ 
+
+        </div>
+
+      </div>
+      
+  </main>
+{% endblock content %}
+ 

@@ -1,0 +1,56 @@
+{% extends "base.html" %}
+{% block title %}مقالات{% endblock %}
+{% block content %}
+{% load static %}
+{% load jalali_filters %}
+
+<body style="background-color: #041b35;">
+<br/><br/><br/><br/><br/>
+
+<div class="posts-grid">
+  <div class="row gy-4 d-flex justify-content-center"> 
+
+    {% for dd in articles %}
+      <div class="col-md-6" data-aos="fade-up" data-aos-delay="200">
+        <article class="grid-post mx-auto text-white">
+          <div class="post-img">
+            {% if dd.image %}
+              <img src="{{dd.image.url}}" alt="{{dd.title|default:'Post Image'}}" class="img-fluid w-100" loading="lazy">
+            {% else %}
+              <img src="{% static 'images/default_placeholder.png' %}" alt="تصویر پیش‌فرض" class="img-fluid w-100" loading="lazy">
+            {% endif %}
+            <div class="post-overlay">
+              <span class="category-tag">{{ dd.category.name|default:"" }}</span>
+            </div>
+          </div>
+          <div class="post-content">
+            <h3 class="title">
+    <a href="{% url 'blog-details' dd.id %}" class="text-white">
+        {{ dd.title|default:"عنوان پیش‌فرض" }}
+    </a>
+</h3>
+
+            <div class="post-footer">
+              <div class="author-info d-flex align-items-center">
+                {% if dd.author_image %}
+                  <img src="{{dd.author_image.url}}" alt="{{dd.author_name|default:'Author Image'}}" class="author-img rounded-circle me-2" style="width: 40px; height: 40px;">
+                {% else %}
+                  <div class="author-img rounded-circle me-2 bg-secondary text-white d-flex align-items-center justify-content-center" style="width: 40px; height: 40px; font-size: 14px;">A</div>
+                {% endif %}
+                <span class="author-name text-white">{{ dd.author_name|default:"نویسنده" }}</span>
+              </div>
+              <span class="read-time text-white">3 دقیقه مطالعه</span>
+            </div>
+            <p class="text-white">تاریخ بارگذاری: {{ dd.created_at|default:"تاریخ نامشخص"|to_jalali }}</p>
+          </div>
+        </article>
+      </div>
+    {% empty %}
+      <div class="col-12 text-center my-5">
+        <p class="text-muted">هیچ مقاله‌ای برای نمایش وجود ندارد.</p>
+      </div>
+    {% endfor %}
+  </div>
+</div>
+
+{% endblock content %}

@@ -1,0 +1,12 @@
+{% extends "base.html" %}
+{% block title %}ثبت‌نام{% endblock %}
+{% block content %}
+<br/><br/><br/><br/><br/><br/><br/><br/>
+    <h2>فرم ثبت‌نام</h2>
+<body style="background-color: #4f9bce;"> <!-- تغییر فقط در این خط اعمال شد -->
+    <form method="post">
+        {% csrf_token %}
+        {{ form.as_p }}
+        <button type="submit">ثبت‌نام</button>
+    </form><br/><br/>
+{% endblock content %}

@@ -1,0 +1,13 @@
+{% extends "base.html" %}
+{% block title %}ورود{% endblock %}
+{% block content %}
+<br/><br/><br/><br/><br/><br/><br/><br/>
+    <title>ورود</title>
+<body style="background-color: #4f9bce;"> <!-- تغییر فقط در این خط اعمال شد -->
+    <h2>ورود</h2>
+    <form method="post">
+        {% csrf_token %}
+        {{ form.as_p }}
+        <button type="submit">ورود</button>
+    </form><br/><br/>
+{% endblock content %}
